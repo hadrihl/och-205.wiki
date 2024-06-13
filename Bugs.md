@@ -141,3 +141,8 @@ This error occurs when the Spring Boot application is unable to find the class `
 ## Resolution Steps 
 
 
+## Running the Application 
+
+![https://i.postimg.cc/pXFzRHnH/Media1-ezgif-com-video-to-gif-converter-2.gif](running-the-app)
+
+
