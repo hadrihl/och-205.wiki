@@ -140,12 +140,14 @@ This error occurs when the Spring Boot application is unable to find the class `
 
 ## Resolution Steps 
 
-1. Clean up Entity class (`Store.java`). The issue is, this Entity class is using `javax.persistence.x` library, but the project is using Spring Boot v3.x. Supposed if you use Spring Boot v3 for your project, you should use `jakarta.persistence.x` library. Refer the Spring Boot announcement ![https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.0-Migration-Guide](here). If you use Spring Boot v2 then you can use `javax.persistence.x library`. 
+1. Clean up Entity class (`Store.java`). The issue is, this Entity class is using `javax.persistence.x` library, but the project is using Spring Boot v3.x. Supposed if you use Spring Boot v3 for your project, you should use `jakarta.persistence.x` library. Refer the Spring Boot announcement [here](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.0-Migration-Guide). If you use Spring Boot v2 then you can use `javax.persistence.x library`. 
 
-2. Clean up `pom.xml`. Refer commit ![https://github.com/hadrihl/och-205/commit/93107fca31ba46da8427b80c08f4aad1f2f49ef7](9428cbf)
+2. Clean up `pom.xml`. Refer commit ![9428cbf](https://github.com/hadrihl/och-205/commit/93107fca31ba46da8427b80c08f4aad1f2f49ef7)
+
+3. Repo is available [here]()
 
 ## Re-test the Application 
 
-![https://i.postimg.cc/pXFzRHnH/Media1-ezgif-com-video-to-gif-converter-2.gif](Running-the-app)
+[Running-the-ap](phttps://i.postimg.cc/pXFzRHnH/Media1-ezgif-com-video-to-gif-converter-2.gif)
 
 
