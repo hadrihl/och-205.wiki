@@ -124,6 +124,7 @@ Caused by: java.lang.Throwable: null
 		at org.hibernate.boot.registry.classloading.internal.AggregatedClassLoader.findClass(AggregatedClassLoader.java:206) ~[hibernate-core-6.5.2.Final.jar:6.5.2.Final]
 		... 40 common frames omitted
 ...
+```
 
 ## Description
 
